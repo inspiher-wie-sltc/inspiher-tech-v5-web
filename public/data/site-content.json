@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "event": {
+    "name": "InspiHer Tech V5.0",
+    "pageTitle": "InspiHer Tech V5.0 — Agentic AI Coding Competition",
+    "metaDescription": "Join InspiHer Tech V5.0, an Agentic AI coding competition with online sessions and an in-person final.",
+    "tagline": "HEARTEN · EMPOWER · REINFORCE",
+    "footerCopyright": "© 2025 InspiHER{TECH}V5.0 · IEEE WIE Student Branch Affinity Group of SLTC",
+    "dates": {
+      "start": "2027-02-15T09:00:00+05:30"
+    },
+    "registrationUrl": null,
+    "contactEmail": null
+  },
+  "navigation": [
+    {
+      "href": "#home",
+      "label": "Home"
+    },
+    {
+      "href": "#about",
+      "label": "About"
+    },
+    {
+      "href": "#roadmap",
+      "label": "Roadmap"
+    },
+    {
+      "href": "#guideline",
+      "label": "Guideline"
+    },
+    {
+      "href": "#sponsors",
+      "label": "Sponsors & Partners"
+    },
+    {
+      "href": "#register",
+      "label": "Registration"
+    },
+    {
+      "href": "#faq",
+      "label": "FAQ"
+    },
+    {
+      "href": "#contact",
+      "label": "Contact Us"
+    }
+  ],
+  "ui": {
+    "homeLabel": "home",
+    "mainNavigationLabel": "Main navigation",
+    "openMenuLabel": "Open menu",
+    "closeMenuLabel": "Close menu",
+    "countdownUnits": {
+      "days": "DAYS",
+      "hours": "HRS",
+      "minutes": "MIN",
+      "seconds": "SEC"
+    },
+    "countdownPlaceholder": "--",
+    "eventDateLabel": "PHYSICAL COMPETITION DATE",
+    "eventPassedLabel": "EVENT PASSED",
+    "sessionStartsInLabel": "STARTS IN",
+    "sessionDatePendingLabel": "DATE TO BE ANNOUNCED",
+    "toBeAnnounced": "TO BE ANNOUNCED",
+    "scrollCueLabel": "SCROLL TO EXPLORE",
+    "aboutRoadmapLink": "Explore the event roadmap",
+    "onlineSessionLabel": "ONLINE SESSION",
+    "inPersonFinalLabel": "IN-PERSON FINAL",
+    "sessionFallbackTitle": "Session details",
+    "sessionFallbackDescription": "Details to be announced.",
+    "partnerLogoAlt": "{name} logo",
+    "contactPhotoAlt": "{name} portrait",
+    "contactLinksLabel": "{name} contact links",
+    "linkedinLabel": "Connect with {name} on LinkedIn",
+    "emailLabel": "Email {name}",
+    "phoneLabel": "Call {name}",
+    "backToTopLabel": "BACK TO TOP",
+    "copyrightSymbol": "©"
+  },
+  "hero": {
+    "headline": [
+      "Code the",
+      "unwritten."
+    ],
+    "description": "An Agentic AI coding competition for people ready to build beyond the prompt.",
+    "countdownLabel": "COUNTDOWN TO PHYSICAL COMPETITION",
+    "countdownTarget": null,
+    "organizersLabel": "PROUDLY ORGANIZED BY"
+  },
+  "organizers": [
+    {
+      "mark": "IEEE WIE",
+      "name": "IEEE WIE Student Branch Affinity Group of SLTC",
+      "logo": "src/assets/images/organizers/WIE New Logo white.png"
+    },
+    {
+      "mark": "SLTC",
+      "name": "Sri Lanka Technological Campus",
+      "logo": "src/assets/images/organizers/sb-logo-white.png"
+    }
+  ],
+  "challenge": {
+    "kicker": "ABOUT",
+    "tagline": "PROJECT OVERVIEW",
+    "heading": [
+      "Empowering women",
+      "through tech."
+    ],
+    "projectOverview": "InspiHER{Tech}V5.0, organized by the IEEE WIE Student Branch Affinity Group of SLTC, continues its mission to empower and inspire female undergraduates in STEM and IT fields. The program focuses on enhancing participants' technical knowledge, problem-solving abilities, and creativity through interactive learning experiences.",
+    "details": [
+      {
+        "title": "LEARNING FOCUS",
+        "icon": "learning",
+        "description": "It also encourages collaboration, confidence building, and awareness of Machine Learning concepts, preparing young women to take on future challenges in the tech industry."
+      },
+      {
+        "title": "HACKATHON CHALLENGE",
+        "icon": "challenge",
+        "description": "This project focuses on developing a clean and efficient solution to a HackerRank-style problem as part of our hackathon participation. We aim to analyze the question carefully, design an optimized algorithm, and implement it using clear and structured code."
+      }
+    ],
+    "objectivesLabel": "EVENT OBJECTIVES",
+    "objectivesHeading": "What we aim to achieve",
+    "objectives": [
+      "To analyze the Hackerrank problem accurately and understand all constraints and requirements.",
+      "To design and implement an efficient algorithm that solves the problem optimally.",
+      "To demonstrate teamwork and problem-solving skills by delivering a clean, correct, and timely solution."
+    ],
+    "targetAudience": {
+      "label": "TARGET AUDIENCE",
+      "description": "Female undergraduates in STEM and IT fields.",
+      "areas": [
+        "STEM",
+        "IT",
+        "Engineering",
+        "Computer Science"
+      ]
+    }
+  },
+  "program": {
+    "kicker": "ROADMAP",
+    "tagline": "LEARN. BUILD. PRESENT.",
+    "labels": {
+      "highlights": "Key Highlights",
+      "outcome": "Outcome",
+      "discoverMore": "Discover More",
+      "closeDialogLabel": "Close event details",
+      "date": "DATE",
+      "time": "TIME",
+      "platform": "PLATFORM",
+      "venue": "VENUE",
+      "joinZoomMeeting": "Join Zoom Meeting",
+      "googleLocation": "Open Google Maps",
+      "zoomPlatform": "Zoom",
+      "inPersonPlatform": "In person"
+    },
+    "heading": [
+      "Learn together.",
+      "Build what matters."
+    ],
+    "description": "Learn, experiment, then bring your ideas to the room. The journey moves from online sessions to an in-person final.",
+    "sequence": [
+      {
+        "type": "online-session",
+        "number": "01",
+        "title": "InspiHER{MLArena} – Phase 1",
+        "summary": "Apply workshop learning through practical Machine Learning tasks that build problem-solving and critical thinking.",
+        "_dateTimeInstructions": "Set date as YYYY-MM-DD, startTime as 24-hour HH:mm, and timezone as an offset such as +05:30. These fields drive the session countdown.",
+        "date": "2027-01-03",
+        "startTime": "19:00",
+        "timezone": "+05:30",
+        "platform": "Via Zoom",
+        "joinUrl": null,
+        "description": "InspiHER{MLArena} is the first practical phase of the program, where participants apply the knowledge gained during the workshop series. This phase bridges the gap between theory and practice through structured tasks designed to enhance problem-solving and critical thinking.",
+        "highlights": [
+          "Application of learned Machine Learning concepts",
+          "Focus on practical problem-solving",
+          "Guided tasks to build confidence",
+          "Strengthens analytical and logical thinking"
+        ],
+        "outcome": "Participants develop the ability to apply theoretical knowledge in practical scenarios with confidence."
+      },
+      {
+        "type": "online-session",
+        "number": "02",
+        "title": "Build with intent",
+        "summary": "Turn early concepts into working agentic AI systems and strengthen your approach with the community.",
+        "_dateTimeInstructions": "Set date as YYYY-MM-DD, startTime as 24-hour HH:mm, and timezone as an offset such as +05:30. These fields drive the session countdown.",
+        "date": "2027-01-05",
+        "startTime": "19:00",
+        "timezone": "+05:30",
+        "platform": "Via Zoom",
+        "joinUrl": null,
+        "description": "Turn concepts into working agentic systems and sharpen your approach with the community.",
+        "highlights": [
+          "Build working agentic AI systems from core concepts",
+          "Refine your approach with support from the community",
+          "Practice turning an idea into a practical solution"
+        ],
+        "outcome": "Participants leave with a more developed agentic AI solution and a sharper approach to building it."
+      },
+      {
+        "type": "in-person-final-session",
+        "number": "03",
+        "title": "Bring it to life",
+        "summary": "Meet in person for the final session and bring your Agentic AI challenge work to its next stage.",
+        "_dateTimeInstructions": "Set date as YYYY-MM-DD, startTime as 24-hour HH:mm, and timezone as an offset such as +05:30. These fields drive the hero countdown and final session date/time.",
+        "date": "2027-01-15",
+        "startTime": "09:00",
+        "timezone": "+05:30",
+        "venue": "Sri Lnaka Technology Campus - padukka",
+        "locationUrl": null,
+        "description": "Meet in person for the final session and bring your Agentic AI challenge work to its next stage.",
+        "highlights": [
+          "Meet in person for the final session",
+          "Bring your Agentic AI challenge work to its next stage",
+          "Share your progress with the event community"
+        ],
+        "outcome": "Participants bring their Agentic AI challenge work to its next stage through an in-person final session."
+      }
+    ]
+  },
+  "mindset": {
+    "kicker": "GUIDELINES",
+    "tagline": "HUMAN × MACHINE",
+    "heading": [
+      "Make it think.",
+      "Make it matter."
+    ],
+    "description": "The most interesting question isn’t what AI can answer. It’s what we can create when we give it the ability to act.",
+    "guidelines": [
+      "Open to all female undergraduates in STEM and IT fields.",
+      "Team collaboration is encouraged and rewarded.",
+      "Solutions must be original and properly structured.",
+      "Strict timeline adherence for submissions.",
+      "Active participation in discussions and Q&A sessions."
+    ],
+    "importantLabel": "IMPORTANT",
+    "importantNotice": "All participants must adhere to the IEEE code of conduct and maintain a respectful, inclusive environment.",
+    "delegateBookLabel": "View Delegate Book",
+    "delegateBookUrl": null,
+    "delegateBookUnavailableLabel": "Delegate Book link has not been added yet."
+  },
+  "registration": {
+    "kicker": "YOUR MOVE, BUILDER",
+    "headline": [
+      "The future is",
+      "waiting on you."
+    ],
+    "description": "Get ready to explore Agentic AI, meet fellow builders, and make something that moves the world forward.",
+    "button": "Registration details coming soon"
+  },
+  "faqSection": {
+    "kicker": "FAQ",
+    "tagline": "COMMON QUESTIONS",
+    "heading": [
+      "Before you",
+      "dive in."
+    ]
+  },
+  "sponsorsSection": {
+    "kicker": "COMMUNITY",
+    "tagline": "SPONSORS & PARTNERS",
+    "logoHeading": "Sponsors & Partners",
+    "heading": [
+      "Build the future",
+      "with us."
+    ],
+    "description": "Connect your organization with emerging builders and the next generation of Agentic AI innovators.",
+    "emptyMessage": "Sponsor and partner announcements will appear here once they are confirmed.",
+    "sponsorCta": {
+      "kicker": "PARTNER WITH US",
+      "heading": "Put your brand beside the next generation of builders.",
+      "description": "Support an inclusive Agentic AI competition and connect your organization with emerging technology talent.",
+      "buttonLabel": "Become a sponsor",
+      "href": null
+    }
+  },
+  "contactSection": {
+    "kicker": "CONTACT",
+    "tagline": "THE TEAM BEHIND THE EVENT",
+    "heading": [
+      "Talk to",
+      "our team."
+    ],
+    "description": "Reach the organizers for event questions, partnerships, or participation support.",
+    "teamHeading": "Meet Our Leadership Team",
+    "clubContacts": {
+      "name": "IEEE WIE SLTC",
+      "addressTitle": "Visit Us",
+      "addressLines": [
+        "Sri Lanka Technological Campus",
+        "Padukka, Sri Lanka"
+      ],
+      "emailTitle": "Email Us",
+      "emails": [
+        "wie@sltc.edu.lk",
+        "inspiher.tech@sltc.edu.lk"
+      ],
+      "socialTitle": "Follow Us",
+      "socialHandle": "@ieee_wie_sltc",
+      "hashtag": "#InspiHERtechV5"
+    }
+  },
+  "visualIdentity": {
+    "heroAsset": "/assets/dragon-girl-cutout.png",
+    "heroAlt": "Cybernetic girl with dark hair, violet mechanical details, and subtle dragon-inspired accents",
+    "guidelineAsset": "/assets/cyber-dragon-cutout.png",
+    "guidelineAlt": "Purple cybernetic dragon with glowing violet circuitry"
+  },
+  "faqs": [
+    {
+      "question": "What is an Agentic AI coding competition?",
+      "answer": "It’s a coding competition focused on AI systems that can plan and take steps toward a goal. The challenge details and rules will be shared before registration."
+    },
+    {
+      "question": "How is the event structured?",
+      "answer": "The program has two online sessions followed by one in-person final session. Dates, platforms, venue, and session details are still to be announced."
+    },
+    {
+      "question": "Who can participate?",
+      "answer": "Eligibility and team requirements have not been announced yet. Check back here for the confirmed guidelines."
+    },
+    {
+      "question": "When does registration open?",
+      "answer": "Registration dates and the signup link will be published when they are confirmed."
+    }
+  ],
+  "partners": [],
+  "contacts": [
+    {
+      "name": "Contact name",
+      "position": "IEEE WIE Chairperson",
+      "eventName": "IEEE Student Branch of SLTC",
+      "photo": "src/assets/images/dummy/face.webp",
+      "linkedin": "linkedin@example.com",
+      "email": "name@example.com",
+      "phone": "+94 11 123 4567"
+    },
+    {
+      "name": "Contact name",
+      "position": "IEEE WIE Vice Chairperson",
+      "eventName": "IEEE Student Branch of SLTC",
+      "photo": "src/assets/images/dummy/face.webp",
+      "linkedin": "linkedin@example.com",
+      "email": "name@example.com",
+      "phone": "+94 11 123 4567"
+    },
+    {
+      "name": "Contact name",
+      "position": "Project Chairperson",
+      "eventName": "InspiHer Tech V5.0",
+      "photo": "src/assets/images/dummy/face.webp",
+      "linkedin": "linkedin@example.com",
+      "email": "name@example.com",
+      "phone": "+94 11 123 4567"
+    },
+    {
+      "name": "Contact name",
+      "position": "Co-Chairperson",
+      "eventName": "InspiHer Tech V5.0",
+      "photo": "src/assets/images/dummy/face.webp",
+      "linkedin": "linkedin@example.com",
+      "email": "name@example.com",
+      "phone": "+94 11 123 4567"
+    },
+    {
+      "name": "Contact name",
+      "position": "Co-Chairperson",
+      "eventName": "InspiHer Tech V5.0",
+      "photo": "src/assets/images/dummy/face.webp",
+      "linkedin": "linkedin@example.com",
+      "email": "name@example.com",
+      "phone": "+94 11 123 4567"
+    },
+    {
+      "name": "Contact name",
+      "position": "Co-Chairperson",
+      "eventName": "InspiHer Tech V5.0",
+      "photo": "src/assets/images/dummy/face.webp",
+      "linkedin": "linkedin@example.com",
+      "email": "name@example.com",
+      "phone": "+94 11 123 4567"
+    },
+    {
+      "name": "Contact name",
+      "position": "Project Secretary",
+      "eventName": "InspiHer Tech V5.0",
+      "photo": "src/assets/images/dummy/face.webp",
+      "linkedin": "linkedin@example.com",
+      "email": "name@example.com",
+      "phone": "+94 11 123 4567"
+    }
+  ],
+  "templates": {
+    "partner": {
+      "name": "Company name",
+      "category": "Sponsorship or partnership title",
+      "logo": "src/assets/images/sponsorships/company-logo.png",
+      "url": null
+    },
+    "contact": {
+      "name": "Contact name",
+      "position": "Event role or position",
+      "eventName": "InspiHer Tech V5.0",
+      "photo": "src/assets/images/dummy/face.webp",
+      "linkedin": null,
+      "email": "name@example.com",
+      "phone": null
+    }
+  }
+}
