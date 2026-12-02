@@ -3,7 +3,7 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches:
-      - main
+      - inspiher-tech-v5-web
   workflow_dispatch:
 
 permissions:
